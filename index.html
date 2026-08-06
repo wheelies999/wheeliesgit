@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perth Local News | Your City. Your Stories.</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#003366,#0059b3);
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80') center/cover;
+    height:70vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+}
+
+.hero-content{
+    position:relative;
+    color:white;
+    text-align:center;
+    max-width:800px;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:56px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:35px;
+}
+
+.button{
+    display:inline-block;
+    background:#ff9800;
+    color:white;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.button:hover{
+    background:#e68900;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:70px auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    color:#003366;
+    font-size:38px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card h3{
+    color:#003366;
+    margin-bottom:15px;
+}
+
+.newsletter{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.newsletter h2{
+    font-size:38px;
+    margin-bottom:20px;
+}
+
+.newsletter p{
+    margin-bottom:30px;
+}
+
+.newsletter input{
+    width:300px;
+    max-width:90%;
+    padding:14px;
+    border:none;
+    border-radius:5px;
+    margin-right:10px;
+}
+
+.newsletter button{
+    padding:14px 25px;
+    background:#ff9800;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.newsletter button:hover{
+    background:#e68900;
+}
+
+footer{
+    background:#001f3f;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:38px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    margin:0 10px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Perth Local News</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Latest News</a>
+<a href="#">Business</a>
+<a href="#">Sport</a>
+<a href="#">Community</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>Perth's Trusted Source for Local News</h1>
+<p>Breaking news, community stories, local events, business updates and everything happening across Perth and Western Australia.</p>
+
+<a href="#" class="button">Read Today's Headlines</a>
+
+</div>
+
+</section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>Why Read Perth Local News?</h2>
+<p>Stay informed with reliable coverage from across the city.</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Breaking News</h3>
+<p>Fast updates covering important events, transport, weather and emergency information affecting Perth residents.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Community Stories</h3>
+<p>Highlighting local achievements, schools, neighbourhood initiatives and inspiring people making a difference.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Business & Economy</h3>
+<p>Stay updated with Perth's growing business sector, employment news and investment opportunities.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<section class="newsletter">
+
+<h2>Stay Updated</h2>
+
+<p>Join thousands of Perth readers receiving daily local news.</p>
+
+<form>
+
+<input type="email" placeholder="Enter your email">
+
+<button type="submit">Subscribe</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Perth Local News. All Rights Reserved.</p>
+
+<p>Your City. Your Stories.</p>
+
+</footer>
+
+</body>
+</html>
